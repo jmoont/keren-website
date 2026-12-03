@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Keren Moont | Cinematographer and camera operator</title>
   <meta name="description" content="Portfolio of Keren Moont, an aspiring cinematographer and camera operator from Hertfordshire.">
-  <meta name="theme-color" content="#0e0e0e">
+  <meta name="theme-color" content="#0b0b0c">
   <meta property="og:title" content="Keren Moont | Cinematographer and camera operator">
   <meta property="og:description" content="Portfolio of Keren Moont, an aspiring cinematographer and camera operator from Hertfordshire.">
   <meta property="og:type" content="website">
@@ -13,12 +13,13 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Oswald:wght@300;400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Instrument+Serif:ital@0;1&display=swap">
   <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
   <link rel="stylesheet" href="css/site.css">
 </head>
-<body id="top">
+<body id="top" class="page-home">
   <svg xmlns="http://www.w3.org/2000/svg" class="d-none" aria-hidden="true">
     <symbol id="i-logo" viewBox="0 0 424.36 512.03"><path d="M188.66 53.34c11.55-9.88 27.78-14.88 42.86-15.11l8.25-.12 123.77-.3c18.56-.88 28.89 16.15 16.37 30.8-97.64 121.25-200.16 263.48-299.88 382.11l-45.75 56.05C23.33 516.41 2.68 512.78.01 496 .02 496.01 0 18.73 0 18.73 0-2.06 51.24-6.7 67.57 10.68c1.45 2.44 2.84 7.29 3.4 10.77l.05 309.17c37.93-43.64 86.87-103.51 123.58-148.24 14.02-19.13 49.9-58.52 61.42-78.39l-88.47-.09c-6.18 0-10.79-9.08-7.61-14.02 9.11-12.54 17.59-25.72 28.72-36.53Zm-2.21 387.93c-7.11-9.32-23.98-20.29-24.38-33.07.28-8.14 4.6-10.39 10.63-14.08 14.75-.34 116.21-.61 133.41-.69l-66.08-80.5c-5.93-7.23-5.65-17.22 1.54-23.78 25.49-29.78 32.61-50.86 61.73-7.3 19.03 22.43 97.36 119.84 117.28 144.45 7.61 9.64 3.36 23.28-9.31 27.54-43.56-.37-166.13.25-207.84-.24-6.5-.5-12.65-7.73-16.97-12.33Z"/></symbol>
     <symbol id="i-sun" viewBox="0 0 16 16"><path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></symbol>
@@ -30,39 +31,47 @@
     <symbol id="i-play" viewBox="0 0 16 16"><path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/></symbol>
     <symbol id="i-instagram" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></symbol>
     <symbol id="i-linkedin" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z"/></symbol>
   </svg>
 
   <a class="visually-hidden-focusable skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header sticky-top">
+  <!-- Camera HUD: a REC light, a timecode that runs with the scroll, and the current "scene" -->
+  <div class="hud" aria-hidden="true">
+    <span class="hud-rec"><span class="hud-dot"></span>REC</span>
+    <span class="hud-tc" data-timecode>00:00:00:00</span>
+    <span class="hud-scene" data-scene>SC 00 &middot; OPENING</span>
+  </div>
+
+  <header class="site-header" data-header>
     <nav class="navbar navbar-expand-lg" aria-label="Main">
-      <div class="container position-relative">
+      <div class="container-fluid site-gutter position-relative">
         <a class="navbar-brand d-lg-none" href="#top" aria-label="Keren Moont, back to top">
           <svg class="logo" aria-hidden="true"><use href="#i-logo"/></svg>
         </a>
         <div class="d-flex align-items-center gap-2 d-lg-none">
-          <button class="theme-toggle btn" type="button" data-theme-toggle aria-label="Switch to light mode">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode">
             <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
             <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
           </button>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
-            <span class="navbar-toggler-icon"></span>
+            <span class="toggler-bars" aria-hidden="true"><span></span><span></span></span>
           </button>
         </div>
         <div class="collapse navbar-collapse" id="mainNav">
           <ul class="navbar-nav nav-split mx-auto">
-            <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
-            <li class="nav-item"><a class="nav-link" href="#experiences">Experiences</a></li>
+            <li class="nav-item"><a class="nav-link" href="#work"><span class="nav-num">01</span>Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experiences"><span class="nav-num">02</span>Experiences</a></li>
             <li class="nav-item d-none d-lg-flex">
               <a class="navbar-brand" href="#top" aria-label="Keren Moont, back to top">
                 <svg class="logo" aria-hidden="true"><use href="#i-logo"/></svg>
               </a>
             </li>
-            <li class="nav-item"><a class="nav-link" href="#bio">Bio</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="#bio"><span class="nav-num">03</span>Bio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact"><span class="nav-num">04</span>Contact</a></li>
           </ul>
         </div>
-        <button class="theme-toggle btn d-none d-lg-inline-flex theme-toggle-desktop" type="button" data-theme-toggle aria-label="Switch to light mode">
+        <button class="theme-toggle d-none d-lg-inline-flex theme-toggle-desktop" type="button" data-theme-toggle aria-label="Switch to light mode">
           <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
           <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
         </button>
@@ -71,47 +80,102 @@
   </header>
 
   <main id="main">
-    <!-- Work -->
-    <section id="work" class="section" aria-labelledby="work-title">
-      <div class="container">
-        <!-- Replace with a real still: about 2400 x 800 px -->
-        <img class="hero-img" src="assets/img/hero.svg" width="2400" height="800" alt="Placeholder for the hero image">
-        <h2 id="work-title" class="section-title">Work</h2>
 
-        <div class="work-carousel">
-          <div class="swiper" aria-label="Projects" data-start="1">
-            <div class="swiper-wrapper">
-              <!-- One .swiper-slide per project. Copy a slide to add a project.
-                   The carousel opens on the second slide (data-start="1"). -->
-              <div class="swiper-slide">
-                <div class="project-card is-placeholder">
-                  <img src="assets/img/project-2.svg" width="1200" height="800" alt="" loading="lazy">
-                  <span class="project-card-title">Project coming soon</span>
-                </div>
-              </div>
-              <div class="swiper-slide">
-                <a class="project-card" href="work/ual-media-advertising.html">
-                  <img src="assets/img/project-ual.svg" width="1200" height="800" alt="" loading="lazy">
+    <!-- ============ HERO ============ -->
+    <section class="hero" data-scene-label="SC 00 &middot; OPENING" aria-labelledby="hero-title">
+      <div class="hero-media" data-parallax="0.35">
+        <!-- Placeholder photo from picsum.photos. Replace with a real still, about 2400 x 1350 -->
+        <img src="https://picsum.photos/seed/keren-hero/2400/1350" width="2400" height="1350" alt="" fetchpriority="high">
+      </div>
+      <div class="letterbox letterbox-top" aria-hidden="true"></div>
+      <div class="letterbox letterbox-bottom" aria-hidden="true"></div>
+      <div class="viewfinder" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+      <div class="hero-copy site-gutter">
+        <p class="eyebrow" data-reveal>Hertfordshire, UK &middot; Portfolio 2026</p>
+        <h1 id="hero-title" class="hero-title">
+          <span class="line" data-split>Keren Moont</span>
+          <span class="line line-sub" data-split><em>cinematographer</em> &amp; camera operator</span>
+        </h1>
+        <a class="scroll-cue" href="#work"><span>Scroll</span><span class="scroll-cue-line" aria-hidden="true"></span></a>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" data-marquee>
+        <span>Cinematography</span><span class="star">&#10035;</span>
+        <span><em>Camera operating</em></span><span class="star">&#10035;</span>
+        <span>Directing</span><span class="star">&#10035;</span>
+        <span><em>Storyboards</em></span><span class="star">&#10035;</span>
+        <span>Editing</span><span class="star">&#10035;</span>
+        <span>Cinematography</span><span class="star">&#10035;</span>
+        <span><em>Camera operating</em></span><span class="star">&#10035;</span>
+        <span>Directing</span><span class="star">&#10035;</span>
+        <span><em>Storyboards</em></span><span class="star">&#10035;</span>
+        <span>Editing</span><span class="star">&#10035;</span>
+      </div>
+    </div>
+
+    <!-- ============ WORK ============ -->
+    <section id="work" class="section section-work" data-scene-label="SC 01 &middot; WORK" aria-labelledby="work-title">
+      <div class="site-gutter section-head">
+        <p class="section-num" data-reveal>01 &mdash; Work</p>
+        <h2 id="work-title" class="display-title" data-split>Selected <em>work</em></h2>
+        <p class="section-intro" data-reveal>Adverts, short films and music videos, from first moodboard to final edit.</p>
+      </div>
+
+      <div class="work-carousel">
+        <div class="swiper" aria-label="Projects" data-start="0">
+          <div class="swiper-wrapper">
+            <!-- One .swiper-slide per project. Copy a slide to add a project. -->
+            <div class="swiper-slide">
+              <a class="project-card" href="work/ual-media-advertising.html">
+                <span class="project-card-media"><img src="https://picsum.photos/seed/keren-ual/1600/1000" width="1600" height="1000" alt="" loading="lazy"></span>
+                <span class="project-card-meta">
+                  <span class="project-card-num">01</span>
                   <span class="project-card-title">UAL Media Advertising</span>
-                </a>
+                  <span class="project-card-tag">Advert &middot; Director</span>
+                </span>
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <div class="project-card is-placeholder">
+                <span class="project-card-media"><img src="https://picsum.photos/seed/keren-short/1600/1000" width="1600" height="1000" alt="" loading="lazy"></span>
+                <span class="project-card-meta">
+                  <span class="project-card-num">02</span>
+                  <span class="project-card-title">Short film</span>
+                  <span class="project-card-tag">Coming soon</span>
+                </span>
               </div>
-              <div class="swiper-slide">
-                <div class="project-card is-placeholder">
-                  <img src="assets/img/project-3.svg" width="1200" height="800" alt="" loading="lazy">
-                  <span class="project-card-title">Project coming soon</span>
-                </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="project-card is-placeholder">
+                <span class="project-card-media"><img src="https://picsum.photos/seed/keren-music/1600/1000" width="1600" height="1000" alt="" loading="lazy"></span>
+                <span class="project-card-meta">
+                  <span class="project-card-num">03</span>
+                  <span class="project-card-title">Music video</span>
+                  <span class="project-card-tag">Coming soon</span>
+                </span>
               </div>
-              <div class="swiper-slide">
-                <div class="project-card is-placeholder">
-                  <img src="assets/img/project-4.svg" width="1200" height="800" alt="" loading="lazy">
-                  <span class="project-card-title">Project coming soon</span>
-                </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="project-card is-placeholder">
+                <span class="project-card-media"><img src="https://picsum.photos/seed/keren-screenplay/1600/1000" width="1600" height="1000" alt="" loading="lazy"></span>
+                <span class="project-card-meta">
+                  <span class="project-card-num">04</span>
+                  <span class="project-card-title">GCSE screenplay</span>
+                  <span class="project-card-tag">Coming soon</span>
+                </span>
               </div>
             </div>
           </div>
+        </div>
+        <div class="carousel-controls site-gutter">
           <button class="carousel-btn carousel-prev" type="button" aria-label="Previous project">
             <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg>
           </button>
+          <div class="carousel-progress" aria-hidden="true"><span data-carousel-bar></span></div>
           <button class="carousel-btn carousel-next" type="button" aria-label="Next project">
             <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
           </button>
@@ -119,69 +183,136 @@
       </div>
     </section>
 
-    <!-- Experiences -->
-    <section id="experiences" class="section" aria-labelledby="experiences-title">
-      <div class="container">
-        <h2 id="experiences-title" class="section-title">Experiences</h2>
+    <!-- ============ FULL-BLEED BREAK with quote ============ -->
+    <figure class="break" aria-label="Quote">
+      <div class="break-media" data-parallax="0.25">
+        <img src="https://picsum.photos/seed/keren-break/2400/1400" width="2400" height="1400" alt="" loading="lazy">
+      </div>
+      <blockquote class="break-quote site-gutter">
+        <p data-split>Film brings people together, <em>even in the darkest of times.</em></p>
+      </blockquote>
+    </figure>
+
+    <!-- ============ EXPERIENCES ============ -->
+    <section id="experiences" class="section" data-scene-label="SC 02 &middot; EXPERIENCES" aria-labelledby="experiences-title">
+      <div class="site-gutter section-head">
+        <p class="section-num" data-reveal>02 &mdash; Experiences</p>
+        <h2 id="experiences-title" class="display-title" data-split>Learning <em>the craft</em></h2>
+      </div>
+
+      <div class="site-gutter">
+        <ol class="timeline list-unstyled">
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-media">
+              <img src="https://picsum.photos/seed/keren-esa/1200/900" width="1200" height="900" alt="" loading="lazy">
+              <!-- Logo placeholder: check permission before using the real Elstree Screen Arts logo -->
+            </div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">Elstree Screen Arts Academy &middot; Now</p>
+              <h3 class="timeline-title">Creative Media, UAL</h3>
+              <p class="prose">I passed 10 GCSEs, including Film Studies where I studied 6 different films from different decades, genres and countries. I also created a 5 minute screenplay, 1 minute shooting script and evaluation as part of the coursework. I am currently studying Creative Media UAL at Elstree Screen Arts Academy where I am participating in numerous projects such as creating a short film and music video.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-media">
+              <img src="https://picsum.photos/seed/keren-elstree/1200/900" width="1200" height="900" alt="" loading="lazy">
+            </div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">Elstree Studios &middot; Work experience</p>
+              <h3 class="timeline-title">100 years of Elstree</h3>
+              <p class="prose">I took part in some work experience at Elstree Studios, which included researching how different companies have marked their 100th anniversary, as Elstree Studios is currently celebrating their 100th anniversary.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FILM STRIP: pinned horizontal scroll on desktop ============ -->
+    <section class="filmstrip" aria-label="Stills" data-filmstrip>
+      <div class="filmstrip-inner">
+        <div class="filmstrip-intro site-gutter">
+          <p class="section-num">Behind the lens</p>
+          <p class="filmstrip-lead">Frames from set, <em>in sequence.</em></p>
+        </div>
+        <div class="filmstrip-track" data-filmstrip-track>
+          <figure class="frame"><img src="https://picsum.photos/seed/keren-still-1/1200/800" width="1200" height="800" alt="" loading="lazy"><figcaption>F 001</figcaption></figure>
+          <figure class="frame"><img src="https://picsum.photos/seed/keren-still-2/1200/800" width="1200" height="800" alt="" loading="lazy"><figcaption>F 002</figcaption></figure>
+          <figure class="frame"><img src="https://picsum.photos/seed/keren-still-3/1200/800" width="1200" height="800" alt="" loading="lazy"><figcaption>F 003</figcaption></figure>
+          <figure class="frame"><img src="https://picsum.photos/seed/keren-still-4/1200/800" width="1200" height="800" alt="" loading="lazy"><figcaption>F 004</figcaption></figure>
+          <figure class="frame"><img src="https://picsum.photos/seed/keren-still-5/1200/800" width="1200" height="800" alt="" loading="lazy"><figcaption>F 005</figcaption></figure>
+          <figure class="frame"><img src="https://picsum.photos/seed/keren-still-6/1200/800" width="1200" height="800" alt="" loading="lazy"><figcaption>F 006</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BIO ============ -->
+    <section id="bio" class="section section-bio" data-scene-label="SC 03 &middot; BIO" aria-labelledby="bio-title">
+      <div class="site-gutter">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-md-5">
+            <div class="portrait" data-shutter>
+              <img src="https://picsum.photos/seed/keren-portrait/1000/1250" width="1000" height="1250" alt="Placeholder for a portrait of Keren" loading="lazy">
+            </div>
+          </div>
+          <div class="col-md-7 col-xl-6 offset-xl-1">
+            <p class="section-num" data-reveal>03 &mdash; Bio</p>
+            <h2 id="bio-title" class="display-title" data-split>Hello, I'm <em>Keren.</em></h2>
+            <p class="prose prose-lg" data-reveal>My name is Keren Moont and I am a 16 year old aspiring cinematographer and camera operator. Having grown up in Hertfordshire, one of the main areas for film production in the UK, I was always intrigued by the film and media industry.</p>
+            <p class="prose" data-reveal>Film and media had always felt like such an important part of human connection, bringing people together even in the darkest of times. It has always played such a large role in my life and I hope to be able to create a similar experience, uniting new and old generations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section-contact" data-scene-label="SC 04 &middot; CONTACT" aria-labelledby="contact-title">
+      <div class="site-gutter">
         <div class="row g-4 g-lg-5">
-          <div class="col-md-6">
-            <p class="prose">I passed 10 GCSEs, including Film Studies where I studied 6 different films from different decades, genres and countries. I also created a 5 minute screenplay, 1 minute shooting script and evaluation as part of the coursework. I am currently studying Creative Media UAL at Elstree Screen Arts Academy where I am participating in numerous projects such as creating a short film and music video.</p>
-            <!-- Logo placeholder: check permission before using the real logo -->
-            <img class="experience-logo" src="assets/img/logo-esa.svg" width="600" height="200" alt="Placeholder for the Elstree Screen Arts logo" loading="lazy">
+          <div class="col-lg-5">
+            <p class="section-num" data-reveal>04 &mdash; Contact</p>
+            <h2 id="contact-title" class="display-title" data-split>Let's make <em>something.</em></h2>
+            <p class="section-intro" data-reveal>Working on a shoot and need a camera operator? Send a message and I'll get back to you.</p>
+            <ul class="social-links list-unstyled" data-reveal>
+              <!-- Replace # with the real profile links -->
+              <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram</span><svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+              <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span><svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+            </ul>
           </div>
-          <div class="col-md-6">
-            <p class="prose">I took part in some work experience at Elstree Studios, which included researching how different companies have marked their 100th anniversary, as Elstree Studios is currently celebrating their 100th anniversary.</p>
-            <img class="experience-logo experience-logo-square" src="assets/img/logo-elstree.svg" width="400" height="400" alt="Placeholder for the Elstree Studios 100 logo" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bio -->
-    <section id="bio" class="section" aria-labelledby="bio-title">
-      <div class="container">
-        <div class="row g-4 g-lg-5 align-items-start">
-          <div class="col-md-5 col-lg-4 offset-lg-1">
-            <img class="portrait" src="assets/img/portrait.svg" width="900" height="1200" alt="Placeholder for a portrait of Keren" loading="lazy">
-          </div>
-          <div class="col-md-7 col-lg-6">
-            <h2 id="bio-title" class="section-title text-start mt-0">Bio</h2>
-            <p class="prose">My name is Keren Moont and I am a 16 year old aspiring cinematographer and camera operator. Having grown up in Hertfordshire, one of the main areas for film production in the UK, I was always intrigued by the film and media industry. Film and media had always felt like such an important part of human connection, bringing people together even in the darkest of times. It has always played such a large role in my life and I hope to be able to create a similar experience, uniting new and old generations.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section" aria-labelledby="contact-title">
-      <div class="container">
-        <h2 id="contact-title" class="section-title">Contact</h2>
-        <div class="row">
-          <div class="col-lg-6">
+          <div class="col-lg-6 offset-lg-1">
             <!-- Replace YOUR_FORM_ID with the ID from formspree.io -->
-            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
-              <div class="form-floating mb-3">
-                <input class="form-control" type="text" id="name" name="name" placeholder="Name" autocomplete="name" required>
-                <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
-                <div class="invalid-feedback">Please enter your name.</div>
-              </div>
-              <div class="form-floating mb-3">
-                <input class="form-control" type="email" id="email" name="email" placeholder="Email" autocomplete="email" required>
-                <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
-                <div class="invalid-feedback">Please enter a valid email address.</div>
-              </div>
-              <div class="form-floating mb-3">
-                <input class="form-control" type="text" id="subject" name="subject" placeholder="Subject" required>
-                <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
-                <div class="invalid-feedback">Please add a subject.</div>
-              </div>
-              <div class="form-floating mb-3">
-                <textarea class="form-control message-field" id="message" name="message" placeholder="Message" required></textarea>
-                <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
-                <div class="invalid-feedback">Please write a message.</div>
+            <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate data-reveal>
+              <div class="row g-4">
+                <div class="col-sm-6">
+                  <div class="field">
+                    <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+                    <input class="form-control" type="text" id="name" name="name" autocomplete="name" required>
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="field">
+                    <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+                    <input class="form-control" type="email" id="email" name="email" autocomplete="email" required>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="field">
+                    <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
+                    <input class="form-control" type="text" id="subject" name="subject" required>
+                    <div class="invalid-feedback">Please add a subject.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="field">
+                    <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                    <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                    <div class="invalid-feedback">Please write a message.</div>
+                  </div>
+                </div>
               </div>
               <input type="text" name="_gotcha" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <button class="btn btn-submit" type="submit">Submit</button>
+              <button class="btn-pill" type="submit"><span>Send message</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
               <div class="form-status mt-3" role="status" aria-live="polite"></div>
             </form>
           </div>
@@ -191,19 +322,23 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
-      <p class="footer-copy small mb-0 text-body-secondary order-last order-md-first">&copy; <span data-year>2026</span> Keren Moont</p>
-      <a class="back-to-top" href="#top"><span>Back to top</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
-      <ul class="social-links list-unstyled d-flex gap-3 mb-0">
-        <!-- Replace # with the real profile links -->
-        <li><a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
-        <li><a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
-      </ul>
+    <div class="site-gutter">
+      <div class="footer-row">
+        <p class="footer-copy mb-0">&copy; <span data-year>2026</span> Keren Moont</p>
+        <a class="back-to-top" href="#top"><span>Back to top</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+        <p class="footer-credit mb-0">Hertfordshire, UK</p>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">Keren <em>Moont</em></p>
     </div>
   </footer>
 
   <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/gsap/gsap.min.js"></script>
+  <script src="assets/vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/gsap/SplitText.min.js"></script>
+  <script src="assets/vendor/lenis/lenis.min.js"></script>
   <script src="js/site.js"></script>
+  <script src="js/motion.js"></script>
 </body>
 </html>

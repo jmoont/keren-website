@@ -1,0 +1,4 @@
+GSAP 3.15.1 (gsap, ScrollTrigger, SplitText)
+Copyright GreenSock / Webflow.
+Free to use under the GSAP Standard "No Charge" License:
+https://gsap.com/standard-license
